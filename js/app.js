@@ -101,7 +101,9 @@ window.onload = () => {
       asideContainerPanel.setAttribute("aria-labelledby", "details-title");
       asideContainerPanel.classList.add('visible');
 
-      asideContainerPanel.focus();
+      // Start at the top so the close button is on screen, then move focus to it
+      asideContainerPanel.scrollTop = 0;
+      asideClose.focus({ preventScroll: true });
     }
   }
 
@@ -347,7 +349,9 @@ if (backToTopButton) {
       asideContainerPanel.setAttribute("aria-labelledby", "details-title");
       asideContainerPanel.classList.add('visible');
 
-      asideContainerPanel.focus();
+      // Start at the top so the close button is on screen, then move focus to it
+      asideContainerPanel.scrollTop = 0;
+      asideClose.focus({ preventScroll: true });
       
       // Update URL with project hash (use data-project if available, fallback to class)
       const projectId = elem.getAttribute('data-project') || elem.classList[0];

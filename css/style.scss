@@ -1006,6 +1006,8 @@
 
     &.visible {
       visibility: visible;
+      // Apply at once when opening, so the close button can take focus
+      transition: none;
     }
 
     /* Panel is white in both themes, so links keep the light-theme colour */

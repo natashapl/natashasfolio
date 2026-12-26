@@ -146,6 +146,97 @@
           </div>          
 
           <ul class="grid portfolio">
+            <li class="simpleDonationPageDetail grid-item frontEnd" data-category="frontEnd" data-project="simpleDonationPageDetail">
+              <a href="#simpleDonationPageDetail" class="gridItemLink" aria-controls="aside" aria-expanded="false">
+                <img class="thumbnail" loading="lazy" width="350" height="250" src="/img/thumb-simpleDonationPage.webp" alt="Simple Donation Page thumbnail">
+              </a>
+              <div class="details visually-hidden">
+                <h3 id="simpleDonationPageHeader">Simple Donation Page - Open-Source Fundraising Website</h3>
+                <p><span class="text-bold">Role:</span> Frontend Engineer, UI/UX Designer &amp; Project Creator <br />
+                  <span class="text-bold">Live Demo:</span> <a href="https://natashapl.github.io/simple-donation-page/" target="_blank">natashapl.github.io/simple-donation-page</a> <br />
+                  <span class="text-bold">Code Repository:</span> <a href="https://github.com/natashapl/simple-donation-page" target="_blank">github.com/natashapl/simple-donation-page</a> <br />
+                  <span class="text-bold">Live Implementation:</span> <a href="https://support.natashasworld.com/" target="_blank">support.natashasworld.com</a>
+                </p>
+                <img class="fullImage" src="/img/details-simple-donation-page.webp" width="750" height="411" alt="The demonstration fundraiser on desktop and mobile, showing a community garden campaign with its progress toward a $6,000 goal" loading="lazy">
+                <p>Simple Donation Page is a lightweight, customizable, open-source donation website designed for individuals who want greater control over their fundraising experience without relying on a centralized crowdfunding platform.</p>
+
+                <p>Originally created to address my own fundraising needs, the project evolved into a reusable solution that allows others to configure, customize, host and maintain their own donation websites. I designed the experience with an emphasis on accessibility, performance, donor privacy and ease of maintenance.</p>
+
+                <h4>My Contributions</h4>
+                <p class="text-bold">Product Design &amp; User Experience</p>
+                <ul class="basic-list">
+                  <li>Designed a responsive fundraising experience with support for goal-based campaigns and ongoing personal support.</li>
+                  <li>Created a customizable visual system with four color palettes, four typography pairings, custom colors, adjustable title sizes, and light and dark themes.</li>
+                  <li>Designed a browser-based setup tool that allows users to manage content, appearance, payment methods, photos and campaign updates without manually editing configuration files.</li>
+                  <li>Simplified routine content management through an integrated local editing and preview workflow.</li>
+                </ul>
+
+                <p class="text-bold">Frontend Architecture &amp; Development</p>
+                <ul class="basic-list">
+                  <li>Architected a lightweight static website using Astro, TypeScript and CSS without requiring a client-side UI framework.</li>
+                  <li>Implemented schema-based configuration validation using Zod, reusable components and customizable design tokens.</li>
+                  <li>Used Markdown for fundraising stories and campaign updates, supporting content management without requiring a traditional CMS.</li>
+                  <li>Designed the application for static hosting without requiring a dedicated application server or database.</li>
+                </ul>
+
+                <p class="text-bold">Payment Integration &amp; Donation Tracking</p>
+                <ul class="basic-list">
+                  <li>Integrated direct donations through PayPal and Cash App without embedding third-party payment SDKs.</li>
+                  <li>Designed manual and automatic donation tracking options to accommodate different technical requirements.</li>
+                  <li>Integrated Google Apps Script, Gmail and Google Sheets for importing supported PayPal, Cash App and GoFundMe donation notifications.</li>
+                  <li>Implemented donation calculations, duplicate prevention, opening balances and configurable donor recognition.</li>
+                  <li>Designed non-blocking donation totals with cached data and graceful handling of unavailable services.</li>
+                </ul>
+
+                <p class="text-bold">Accessibility</p>
+                <ul class="basic-list">
+                  <li>Established WCAG 2.2 Level AA as the project's accessibility design and testing target.</li>
+                  <li>Prioritized semantic HTML, native controls, visible focus indicators, keyboard navigation and accessible form validation.</li>
+                  <li>Implemented an accessible image carousel, screen reader announcements, reduced-motion support and forced-colors compatibility.</li>
+                  <li>Incorporated automated accessibility testing using axe-core and Playwright.</li>
+                </ul>
+
+                <p class="text-bold">Performance Optimization</p>
+                <ul class="basic-list">
+                  <li>Implemented static HTML generation, inlined CSS, self-hosted WOFF2 fonts, font preloading and optimized AVIF and WebP images.</li>
+                  <li>Minimized client-side JavaScript and established automated asset size budgets.</li>
+                  <li>Ensured external donation tracking requests do not block initial page rendering or access to payment buttons.</li>
+                  <li>Achieved Lighthouse scores of 100 across all four categories on the desktop live demo, with mobile scores of 93 for Performance and 100 for Accessibility, Best Practices and SEO in the documented November 30, 2026 audits.</li>
+                </ul>
+
+                <p class="text-bold">Security &amp; Privacy</p>
+                <ul class="basic-list">
+                  <li>Designed a privacy-first donation experience with anonymous donor recognition by default.</li>
+                  <li>Kept payment processing external and private donation records separate from publicly accessible website data.</li>
+                  <li>Implemented a read-only fundraising summary endpoint, Content Security Policy, Markdown sanitization and configuration validation.</li>
+                  <li>Removed embedded image metadata from published photographs and implemented file backup and conflict protection within the setup tool.</li>
+                </ul>
+
+                <p class="text-bold">Testing &amp; Documentation</p>
+                <ul class="basic-list">
+                  <li>Established automated unit, cross-browser and accessibility testing using Vitest, Playwright and axe-core.</li>
+                  <li>Incorporated Lighthouse CI, ESLint, Prettier, TypeScript checks and production build verification.</li>
+                  <li>Documented 655 passing unit tests and 1,103 passing browser tests in the November 30, 2026 test run.</li>
+                  <li>Created documentation covering installation, customization, donation tracking, deployment, privacy, troubleshooting and ongoing maintenance.</li>
+                </ul>
+
+                <p class="text-bold">Open-Source &amp; AI-Assisted Development</p>
+                <ul class="basic-list">
+                  <li>Released the project under the MIT license to make it freely available for reuse and contribution.</li>
+                  <li>Collaborated with Claude Code and ChatGPT throughout planning, architecture, implementation, debugging, testing and documentation.</li>
+                  <li>Directed the project's design, technical requirements, architectural decisions and iterative quality reviews.</li>
+                  <li>Used feedback from maintaining my own live fundraising website to identify usability issues and improve the experience for other users.</li>
+                </ul>
+
+                <p class="text-bold">Technology Stack</p>
+                <p>Astro, TypeScript, HTML5, CSS, Markdown, Zod, Sharp, Google Apps Script, Google Sheets, Vitest, Playwright, axe-core, Lighthouse CI, GitHub Actions and GitHub Pages.</p>
+
+                <p>
+                  Simple Donation Page demonstrates my ability to identify a real-world problem, evaluate architectural trade-offs, design and develop an accessible solution, and maintain an open-source project informed by practical experience.
+                </p>
+              </div>
+            </li>
+
             <li class="stayForDinnerDetail grid-item frontEnd" data-category="frontEnd" data-project="stayForDinnerDetail">
               <a href="#stayForDinnerDetail" class="gridItemLink" aria-controls="aside" aria-expanded="false">
                 <img class="thumbnail" loading="lazy" width="350" height="250" src="/img/thumb_stayForDinner.webp" alt="Stay for Dinner CSS art kitchen thumbnail">

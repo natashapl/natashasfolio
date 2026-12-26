@@ -208,11 +208,13 @@ async function run() {
   );
   check('every aria-controls points at a real element', dangling.length === 0, `dangling: ${JSON.stringify(dangling)}`);
 
-  // Open a project, then another, and confirm only one trigger is expanded
+  // Open a project, then another, and confirm only one trigger is expanded.
+  // With the panel open the page slides left, so only the third grid column
+  // stays clickable: the second project opened must be in that column.
   await page.evaluate(() => window.scrollTo(0, document.getElementById('portfolio').offsetTop));
   await settle(page);
 
-  await page.click('[data-project="personalFinanceDetail"] .gridItemLink');
+  await page.click('[data-project="moodTrackerDetail"] .gridItemLink');
   await settle(page);
 
   const afterFirstOpen = await page.evaluate(() =>
@@ -220,14 +222,19 @@ async function run() {
       .map((el) => el.closest('[data-project]')?.getAttribute('data-project'))
   );
   check('opening a project expands exactly that one trigger',
-    afterFirstOpen.length === 1 && afterFirstOpen[0] === 'personalFinanceDetail',
+    afterFirstOpen.length === 1 && afterFirstOpen[0] === 'moodTrackerDetail',
     `expanded: ${JSON.stringify(afterFirstOpen)}`);
 
   const panelOpen = await page.evaluate(() => document.body.classList.contains('show-detail'));
   check('panel is open', panelOpen);
 
+  const closeFocused = await page.evaluate(() =>
+    document.activeElement === document.querySelector('.asideContainer .close')
+  );
+  check('opening a project moves focus to the close button', closeFocused);
+
   // Open a second project while the first is still open
-  await page.click('[data-project="moodTrackerDetail"] .gridItemLink');
+  await page.click('[data-project="personalFinanceDetail"] .gridItemLink');
   await settle(page);
 
   const afterSecondOpen = await page.evaluate(() =>
@@ -235,7 +242,7 @@ async function run() {
       .map((el) => el.closest('[data-project]')?.getAttribute('data-project'))
   );
   check('switching projects leaves only the new trigger expanded',
-    afterSecondOpen.length === 1 && afterSecondOpen[0] === 'moodTrackerDetail',
+    afterSecondOpen.length === 1 && afterSecondOpen[0] === 'personalFinanceDetail',
     `expanded: ${JSON.stringify(afterSecondOpen)}`);
 
   const danglingWhileOpen = await page.evaluate(() =>
